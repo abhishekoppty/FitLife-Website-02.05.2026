@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Member</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <span class="logo-main">FITLIFE</span>
+            <span class="logo-sub">by Abhishek</span>
+        </div>
+        <div>
+            <a href="index.html">Dashboard</a>
+            <a href="plans.html">Plans</a>
+            <a href="add.html">Register Member</a>
+            <a href="members.html">Member Management</a>
+            <a href="diet.html">Diet Plan</a>
+        </div>
+    </nav>
+
+    <h1 style="text-align:center;">Register Member</h1>
+
+    <div class="form-container">
+
+    <input id="name" placeholder="Full Name">
+    <input id="address" placeholder="Address">
+    <input id="phone" placeholder="Phone Number">
+
+    <select id="plan">
+        <option>Strength</option>
+        <option>Strength + Cardio</option>
+        <option>Strength + Cardio + Trainer</option>
+    </select>
+
+    <input id="months" placeholder="Months Paid">
+
+    <button onclick="addMember()">Add Member</button>
+
+</div>
+
+    <script src="script.js"></script>
+
+    <footer>© 2026 FitLife Gym</footer>
+
+</body>
+</html>
